@@ -32,15 +32,4 @@ Managing high-volume IT support requests, maintaining SLA compliance, and drafti
 
 ---
 
-## 💻 Getting Started
 
-### Prerequisites
-
-Ensure you have [Node.js](https://nodejs.org/) installed on your machine (v18 or higher recommended).
-
-### Installation & Local Setup
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/IT-ServiceDesk-Hub.git
-   cd IT-ServiceDesk-Hub
